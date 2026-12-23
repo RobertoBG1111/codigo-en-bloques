@@ -1,5 +1,7 @@
 # Código en bloques
 
+**Español** · [English](README.en.md)
+
 ![HTML](https://img.shields.io/badge/HTML-CSS-16233b) ![JavaScript](https://img.shields.io/badge/JavaScript-sin_frameworks-16233b) ![Three.js](https://img.shields.io/badge/Three.js-0.147-16233b) ![SQL](https://img.shields.io/badge/SQL-reglas_de_PostgreSQL-b96a24) ![Python](https://img.shields.io/badge/Python-básico-b96a24)
 
 Escribes SQL o Python y ves en 3D qué le pasa a cada fila mientras tecleas, sin botón de ejecutar.
