@@ -6,7 +6,7 @@
 
 Write SQL or Python and see in 3D what happens to every row as you type, with no run button.
 
-**[Open the app](https://robertobg1111.github.io/codigo-en-bloques/)** (the interface is in Spanish)
+**[Open the app](https://bloques.usanodo.com/)** (the interface is in Spanish)
 
 ![A tower of blocks splits into four as GROUP BY ciudad is typed](docs/demo.gif)
 

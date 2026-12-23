@@ -6,7 +6,7 @@
 
 Escribes SQL o Python y ves en 3D qué le pasa a cada fila mientras tecleas, sin botón de ejecutar.
 
-**[Abrir la app](https://robertobg1111.github.io/codigo-en-bloques/)**
+**[Abrir la app](https://bloques.usanodo.com/)**
 
 ![Una torre de bloques se separa en cuatro al escribir GROUP BY ciudad](docs/demo.gif)
 
